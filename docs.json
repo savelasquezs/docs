@@ -31,7 +31,8 @@
             "icon": "users",
             "pages": [
               "administracion/usuarios",
-              "administracion/pagos-cartera"
+              "administracion/pagos-cartera",
+              "administracion/caja-tecnicos"
             ]
           },
           {
