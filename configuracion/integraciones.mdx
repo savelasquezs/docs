@@ -1,0 +1,57 @@
+---
+title: "Integraciones con Gmail y Google Calendar"
+sidebarTitle: "Integraciones"
+description: "Conecta la cuenta empresarial de Google, recupera una autorización vencida y comprueba Gmail con un correo enviado a un buzón de prueba."
+icon: "plug"
+keywords:
+  - "cuenta empresarial de Google"
+  - "Gmail"
+  - "Google Calendar"
+  - "Volver a autorizar"
+  - "correo de prueba"
+---
+
+import { ManualVideo, VideoTimestamp } from '/snippets/manual-video.jsx';
+
+Conecta la cuenta empresarial de Google para que Soluciones Radicales pueda enviar correo por Gmail y sincronizar los servicios agendados con Calendar. Desde **Integraciones** puedes consultar el estado de la conexión y enviar un mensaje de prueba.
+
+<ManualVideo id="video-integraciones" src="https://pub-2559f81105d04a23a042fba8f4f13697.r2.dev/manual/integraciones-google/v1/integraciones-google-v1.mp4" title="Integraciones de Google · 1:11" />
+
+## Abre Integraciones
+
+Con el rol activo **Administrador**, abre **Configuración → Integraciones**. Allí aparece el estado de la cuenta empresarial.
+
+<Card title="Abrir Integraciones" icon="external-link" horizontal href="https://sr-doc-app-links.solucionesradicales1.workers.dev/open?to=%2Fintegraciones" cta="Abrir en el sistema">
+  Consulta el estado de la cuenta de Google conectada al sistema.
+</Card>
+
+<VideoTimestamp target="video-integraciones" seconds={7.180}>Ver en el video · 0:07</VideoTimestamp>
+
+## Conecta o vuelve a autorizar la cuenta
+
+| Estado | Qué puedes hacer |
+| --- | --- |
+| **Pendiente** | Selecciona **Conectar Google** y elige la cuenta que autorizó tu organización. |
+| **Autorización vencida** | Selecciona **Volver a autorizar** y completa de nuevo el consentimiento en Google. |
+| **Conectada** | Confirma que aparece la cuenta empresarial correcta. Puedes enviar una prueba de Gmail. |
+
+Completa la autorización en Google y regresa a **Integraciones**. Comprueba que el estado sea **Conectada**. El video usa una demostración del consentimiento.
+
+<VideoTimestamp target="video-integraciones" seconds={12.492}>Ver en el video · 0:12</VideoTimestamp>
+
+## Comprueba Gmail con un mensaje de prueba
+
+1. En **Prueba real de Gmail**, escribe en **Destinatario** la dirección de un buzón de prueba que puedas revisar.
+2. Verifica el **Asunto** y el **Mensaje**. Identifica el correo como una prueba.
+3. Selecciona **Enviar prueba** y espera que el sistema confirme el envío.
+4. Revisa el buzón de destino. Si el sistema informa un error, confirma que la conexión sigue activa y que la dirección es correcta.
+
+<VideoTimestamp target="video-integraciones" seconds={43.380}>Ver en el video · 0:43</VideoTimestamp>
+
+<Tip>
+  Usa un buzón controlado por tu equipo. El video muestra el procedimiento con datos de demostración.
+</Tip>
+
+## Consulta la sincronización con Calendar
+
+Calendar se actualiza al guardar cambios de un servicio programado. En esta página puedes comprobar que la cuenta sigue conectada. Consulta el servicio en **Agenda** para revisar el resultado de la programación.
