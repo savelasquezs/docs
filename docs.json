@@ -15,6 +15,7 @@
         "default": true,
         "pages": [
           "index",
+          "primeros-pasos",
           {
             "group": "Clientes",
             "icon": "building-2",
