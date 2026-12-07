@@ -64,7 +64,8 @@
               "operacion/recorrido-mip",
               "operacion/puestos-monitoreo",
               "operacion/hallazgos",
-              "operacion/finalizacion"
+              "operacion/finalizacion",
+              "operacion/refuerzos-residenciales"
             ]
           }
         ]
