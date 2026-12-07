@@ -1,5 +1,3 @@
-import { useEffect } from 'react';
-
 export const ManualVideo = ({ id, src, title }) => {
   useEffect(() => {
     const video = document.getElementById(id);
