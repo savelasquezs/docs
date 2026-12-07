@@ -26,6 +26,11 @@
             ]
           },
           {
+            "group": "Administración",
+            "icon": "users",
+            "pages": ["administracion/usuarios"]
+          },
+          {
             "group": "Configuración",
             "icon": "settings",
             "pages": [

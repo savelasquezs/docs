@@ -1,0 +1,70 @@
+---
+title: "Gestión de usuarios y roles"
+sidebarTitle: "Usuarios"
+description: "Autoriza cuentas de Google, asigna roles administrativos o técnicos y administra las credenciales y el acceso de cada persona del equipo."
+icon: "users"
+keywords:
+  - "agregar usuario"
+  - "autorizar correo"
+  - "asignar rol"
+  - "certificado técnico"
+  - "desactivar usuario"
+---
+
+import { ManualVideo, VideoTimestamp } from '/snippets/manual-video.jsx';
+
+En **Usuarios** autorizas a las personas que pueden ingresar a Soluciones Radicales. Desde allí también puedes cambiar sus roles, consultar sus credenciales técnicas y retirar o restablecer su acceso.
+
+<ManualVideo id="video-usuarios" src="https://pub-2559f81105d04a23a042fba8f4f13697.r2.dev/manual/administracion-usuarios/v1/administracion-usuarios-v1.mp4" title="Gestión de usuarios · 2:20" />
+
+## Abre la lista de usuarios
+
+Con el rol activo **Administrador**, abre **Administración → Usuarios**. La lista muestra el **Correo Google**, los **Roles**, la **Credencial** y el **Estado** de cada persona.
+
+<Card title="Abrir Usuarios" icon="external-link" horizontal href="https://sr-doc-app-links.solucionesradicales1.workers.dev/open?to=%2Fusuarios" cta="Abrir en el sistema">
+  Ve a la administración del acceso de tu equipo.
+</Card>
+
+<VideoTimestamp target="video-usuarios" seconds={8.559}>Ver en el video · 0:09</VideoTimestamp>
+
+## Autoriza a una persona
+
+<Steps>
+  <Step title="Registra sus datos">
+    Selecciona **Agregar usuario**. Escribe el **Nombre completo** y el **Correo Google** con el que la persona ingresará.
+  </Step>
+  <Step title="Asigna al menos un rol">
+    En **Acceso y roles**, elige **Sí** en **Administrador**, **Técnico** o ambos según sus funciones. Si tiene los dos roles, podrá elegir con cuál trabajar al ingresar.
+  </Step>
+  <Step title="Guarda el usuario">
+    Selecciona **Crear usuario** y comprueba que aparezca en la lista como **Activo**.
+  </Step>
+</Steps>
+
+<VideoTimestamp target="video-usuarios" seconds={19.113}>Ver en el video · 0:19</VideoTimestamp>
+
+## Registra o consulta el certificado técnico
+
+Con **Técnico** habilitado, puedes adjuntar un archivo opcional en **Certificado técnico**. Pulsa **Seleccionar archivo** y elige un PDF, JPG o PNG. Si adjuntas un archivo, registra **Fecha de emisión** y **Fecha de vencimiento**. El vencimiento debe ser igual o posterior a la emisión.
+
+<VideoTimestamp target="video-usuarios" seconds={47.164}>Ver en el video · 0:47</VideoTimestamp>
+
+Al editar, usa **Ver certificado** para consultar el archivo actual. Para sustituirlo, selecciona el nuevo archivo y registra sus fechas. Si guardas otros cambios sin seleccionar un nuevo archivo, se conserva el certificado actual.
+
+## Edita datos y roles
+
+En la fila de la persona, abre **Editar**. Actualiza los datos o roles y selecciona **Guardar cambios**. Comprueba el resultado en la lista.
+
+Si el correo ya está vinculado a Google, la persona puede transferir su cuenta desde [Mi perfil](/primeros-pasos#actualiza-tu-perfil).
+
+<VideoTimestamp target="video-usuarios" seconds={81.847}>Ver en el video · 1:22</VideoTimestamp>
+
+## Desactiva o reactiva el acceso
+
+1. Abre **Editar** y cambia **Estado** a **Inactivo**.
+2. Selecciona **Guardar cambios** y confirma con **Desactivar**.
+3. Comprueba que el registro siga visible como **Inactivo**. La persona pierde el acceso y conserva su historial.
+
+<VideoTimestamp target="video-usuarios" seconds={108.043}>Ver en el video · 1:48</VideoTimestamp>
+
+Para restablecer el acceso, vuelve a editar el registro, cambia **Estado** a **Activo** y guarda.
