@@ -63,7 +63,8 @@
               "operacion/inicio-servicio",
               "operacion/recorrido-mip",
               "operacion/puestos-monitoreo",
-              "operacion/hallazgos"
+              "operacion/hallazgos",
+              "operacion/finalizacion"
             ]
           }
         ]
