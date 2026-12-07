@@ -1,0 +1,40 @@
+---
+title: "Gestión de hallazgos durante el servicio"
+sidebarTitle: "Hallazgos"
+description: "Registra hallazgos desde un criterio MIP y da seguimiento a los anteriores con observaciones, acciones correctivas y evidencia fotográfica."
+icon: "clipboard-list"
+keywords:
+  - "nuevo hallazgo"
+  - "acción correctiva"
+  - "seguimiento de hallazgos"
+  - "cerrar hallazgo"
+  - "evidencia"
+---
+
+import { ManualVideo, VideoTimestamp } from '/snippets/manual-video.jsx';
+
+Durante el recorrido MIP puedes registrar un hallazgo asociado a un criterio y actualizar los hallazgos anteriores que correspondan al Área. El servicio conserva el historial de las observaciones y sus evidencias.
+
+<ManualVideo id="video-hallazgos" src="https://pub-2559f81105d04a23a042fba8f4f13697.r2.dev/manual/tecnico-hallazgos/v1/tecnico-hallazgos-v1.mp4" title="Gestión de hallazgos · 1:04" />
+
+## Registra un hallazgo nuevo
+
+En un Servicio en proceso, abre el Área y selecciona **Criterios**. Evalúa el criterio. Si encuentras algo que requiere seguimiento, abre **Fotos y observación**, adjunta y confirma una foto, escribe la **Observación** y selecciona **Guardar**. El sistema registra el hallazgo junto con la evaluación y reutiliza las fotos. Si corriges la evaluación durante la misma visita, también se actualiza el hallazgo asociado.
+
+<VideoTimestamp target="video-hallazgos" seconds={8.546}>Ver en el video · 0:09</VideoTimestamp>
+
+Registra un hallazgo nuevo cuando la inspección lo justifique. Un hallazgo creado en esta visita se incorpora al historial para observar su evolución en visitas posteriores.
+
+## Revisa un hallazgo existente
+
+Selecciona **Ver hallazgo anterior**. Revisa la descripción y las fotos de la visita de origen. Registra el resultado de esta visita según lo que observes.
+
+| Resultado | Cuándo usarlo |
+| --- | --- |
+| **Sigue igual** | La condición se mantiene. Registra la revisión sin cambiar el estado histórico. |
+| **En proceso** | La acción correctiva está en curso. |
+| **Resuelto** | Verificaste que la condición se resolvió. Selecciona **Confirmar resolución** para guardarlo. |
+
+<VideoTimestamp target="video-hallazgos" seconds={33.465}>Ver en el video · 0:33</VideoTimestamp>
+
+El historial conserva el servicio y el técnico que confirmó la resolución. Si el cambio quedó solo en el celular, conserva ese equipo hasta que se sincronice. Antes de finalizar la visita, completa las revisiones obligatorias de los hallazgos anteriores abiertos correspondientes a Áreas accesibles.
