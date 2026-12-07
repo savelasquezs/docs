@@ -1,0 +1,67 @@
+---
+title: "Áreas y plantillas de áreas"
+sidebarTitle: "Áreas y plantillas"
+description: "Organiza la distribución de una Sede de tipo Negocio, crea plantillas globales o privadas y copia las áreas faltantes sin duplicarlas."
+icon: "layers"
+keywords:
+  - "plantilla de áreas"
+  - "agregar área"
+  - "área exterior"
+  - "aplicar plantilla"
+  - "plantilla privada"
+---
+
+import { ManualVideo, VideoTimestamp } from '/snippets/manual-video.jsx';
+
+Una plantilla reúne las áreas que quieres reutilizar en varias Sedes. Puedes copiarla al crear una Sede de tipo **Negocio** o aplicarla a una Sede existente sin duplicar las áreas que ya tiene.
+
+<ManualVideo id="video-areas-plantillas" src="https://pub-2559f81105d04a23a042fba8f4f13697.r2.dev/manual/areas-plantillas/v1/areas-plantillas-v1.mp4" title="Áreas y plantillas · 2:42" />
+
+## Crea una plantilla
+
+Con el rol activo **Administrador**, abre **Configuración → Plantillas de áreas**. Selecciona **Nueva plantilla** y escribe un nombre que identifique la distribución.
+
+<Card title="Abrir Plantillas de áreas" icon="external-link" horizontal href="https://sr-doc-app-links.solucionesradicales1.workers.dev/open?to=%2Fconfiguracion%2Fplantillas-areas" cta="Abrir en el sistema">
+  Consulta o cambia las distribuciones disponibles para las Sedes.
+</Card>
+
+<VideoTimestamp target="video-areas-plantillas" seconds={13.548}>Ver en el video · 0:14</VideoTimestamp>
+
+| Disponibilidad | Dónde puedes aplicarla |
+| --- | --- |
+| **Global** | En las Sedes de cualquier cliente de tipo **Negocio**. |
+| **Privada** | Solo en las Sedes del cliente que selecciones. |
+
+Escribe el nombre de la primera área. Pulsa **Agregar** para incluir más y marca **Exterior** cuando corresponda. Revisa que los nombres de las áreas sean distintos y selecciona **Crear plantilla**.
+
+## Edita o desactiva la plantilla
+
+Selecciona el nombre de la plantilla o la acción **Editar**. Cambia el nombre o las áreas y presiona **Guardar cambios**.
+
+<VideoTimestamp target="video-areas-plantillas" seconds={45.910}>Ver en el video · 0:46</VideoTimestamp>
+
+Para retirar la plantilla de las opciones disponibles, selecciona **Desactivar** y confirma. Para recuperarla, búscala en **Inactivas**, selecciona **Reactivar** y confirma. Las Sedes conservan las áreas que ya copiaron, incluso si la plantilla cambia después.
+
+## Aplica la plantilla a una Sede
+
+### Sede existente
+
+1. Abre la Sede desde [Clientes](/gestion/clientes) y entra en **Áreas**.
+2. Elige **Aplicar plantilla**, selecciona una plantilla activa y presiona **Aplicar**.
+3. Comprueba la lista de áreas. Si **Cocina** ya existe y la plantilla contiene **Cocina** y **Patio**, solo se añade **Patio**. Puedes aplicar la misma plantilla otra vez sin duplicar áreas.
+
+<VideoTimestamp target="video-areas-plantillas" seconds={78.008}>Ver en el video · 1:18</VideoTimestamp>
+
+### Sede nueva
+
+Desde un cliente de tipo **Negocio**, elige **Agregar Sede**, completa sus datos y selecciona una opción en **Plantilla de áreas**. Al presionar **Crear Sede**, se guardan la Sede y las áreas copiadas. Consulta [Gestión de sedes](/gestion/sedes) para completar los demás campos.
+
+<VideoTimestamp target="video-areas-plantillas" seconds={135.314}>Ver en el video · 2:15</VideoTimestamp>
+
+## Administra áreas individuales
+
+- **Agregar Área** crea un área directamente en la Sede. Escribe su nombre y marca **Zona exterior o perimetral** si corresponde.
+- **Editar** permite cambiar un área de esa Sede. Guarda los cambios al terminar.
+- **Eliminar** retira un área sin historial ni dependencias. Si tiene dependencias, el sistema ofrece **Desactivar** para conservar el historial.
+
+<VideoTimestamp target="video-areas-plantillas" seconds={97.606}>Ver en el video · 1:38</VideoTimestamp>
