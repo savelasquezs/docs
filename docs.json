@@ -57,7 +57,8 @@
             "icon": "calendar-days",
             "pages": [
               "operacion/programar-servicios",
-              "operacion/agenda"
+              "operacion/agenda",
+              "operacion/proximos-confirmar"
             ]
           }
         ]
