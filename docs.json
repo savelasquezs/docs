@@ -30,7 +30,8 @@
             "group": "Administración",
             "icon": "users",
             "pages": [
-              "administracion/usuarios"
+              "administracion/usuarios",
+              "administracion/pagos-cartera"
             ]
           },
           {
