@@ -59,7 +59,8 @@
             "pages": [
               "operacion/programar-servicios",
               "operacion/agenda",
-              "operacion/proximos-confirmar"
+              "operacion/proximos-confirmar",
+              "operacion/inicio-servicio"
             ]
           }
         ]
