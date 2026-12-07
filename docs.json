@@ -28,7 +28,9 @@
           {
             "group": "Administración",
             "icon": "users",
-            "pages": ["administracion/usuarios"]
+            "pages": [
+              "administracion/usuarios"
+            ]
           },
           {
             "group": "Configuración",
@@ -48,6 +50,13 @@
                   "configuracion/catalogos-mip/criterios"
                 ]
               }
+            ]
+          },
+          {
+            "group": "Operación",
+            "icon": "calendar-days",
+            "pages": [
+              "operacion/programar-servicios"
             ]
           }
         ]
