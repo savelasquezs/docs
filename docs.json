@@ -50,7 +50,8 @@
                   "configuracion/catalogos-mip/plagas",
                   "configuracion/catalogos-mip/criterios"
                 ]
-              }
+              },
+              "configuracion/certificados"
             ]
           },
           {
