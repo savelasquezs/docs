@@ -1,0 +1,50 @@
+---
+title: "Programación de servicios"
+sidebarTitle: "Programar servicios"
+description: "Programa visitas para un Negocio o una Casa, asigna el equipo, registra los productos previstos y revisa la tarifa y el refuerzo propuesto."
+icon: "calendar-plus"
+keywords:
+  - "agendar servicio"
+  - "programar visita"
+  - "técnico responsable"
+  - "productos previstos"
+  - "visita residencial"
+  - "refuerzo"
+---
+
+import { ManualVideo, VideoTimestamp } from '/snippets/manual-video.jsx';
+
+Programa un servicio para reservar el horario de una visita y dejar listo el equipo que la atenderá. Los clientes de tipo **Negocio** se programan por Sede. Los de tipo **Casa** usan la dirección de su ficha.
+
+<ManualVideo id="video-programar-servicios" src="https://pub-2559f81105d04a23a042fba8f4f13697.r2.dev/manual/servicios-programacion/v1/servicios-programacion-v1.mp4" title="Programación de servicios · 1:40" />
+
+## Abre el formulario
+
+Con el rol activo **Administrador**, entra en **Servicios** y selecciona **Programar servicio**.
+
+<VideoTimestamp target="video-programar-servicios" seconds={8.622}>Ver en el video · 0:09</VideoTimestamp>
+
+## Programa una visita para un Negocio
+
+1. Busca al cliente y selecciona la **Sede** que vas a atender. El valor del servicio **Principal** se toma de la tarifa de esa Sede.
+2. Completa **Fecha y hora**, revisa **Duración (min)** y elige al técnico en **Responsable**.
+3. Si necesitas más personas en la visita, usa **Colaboradores** para agregar otros técnicos.
+4. Si la Sede maneja refuerzo, revisa la segunda visita que el sistema propone tres semanas después, sin cobro adicional. Puedes ajustar su fecha y hora.
+
+<VideoTimestamp target="video-programar-servicios" seconds={21.911}>Ver en el video · 0:22</VideoTimestamp>
+
+## Registra los productos previstos
+
+Abre **Productos previstos** y añade cada producto que planeas utilizar. Registra su lote y fecha de vencimiento. La dosis y los métodos vienen del [catálogo de productos](/configuracion/catalogos-mip/productos).
+
+<VideoTimestamp target="video-programar-servicios" seconds={42.836}>Ver en el video · 0:43</VideoTimestamp>
+
+Antes de guardar, revisa el horario, las personas asignadas y los productos. Elige **Agendar servicio**. Si el formulario incluye un refuerzo, se guarda junto con el Principal.
+
+## Programa una visita residencial
+
+Busca al cliente de tipo **Casa**. El formulario muestra su dirección sin pedir una Sede. Indica la fecha, la hora y el responsable. Registra el valor de esta visita en pesos o ajusta la tarifa que ya esté precargada. Revisa los datos y selecciona **Agendar servicio**.
+
+<VideoTimestamp target="video-programar-servicios" seconds={64.779}>Ver en el video · 1:05</VideoTimestamp>
+
+Una visita residencial se programa sin refuerzo automático.
