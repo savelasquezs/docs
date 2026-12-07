@@ -1,0 +1,42 @@
+---
+title: "Consulta y envío de informes técnicos MIP"
+sidebarTitle: "Informes técnicos"
+description: "Abre el informe de un Servicio Principal finalizado, revisa sus evidencias y comparte el enlace junto con los certificados que correspondan."
+icon: "file-chart-column"
+keywords:
+  - "informe técnico"
+  - "enviar informe MIP"
+  - "historial de servicios"
+  - "enlace del informe"
+  - "revocar enlace"
+---
+
+import { ManualVideo, VideoTimestamp } from '/snippets/manual-video.jsx';
+
+El informe técnico describe el resultado de una visita al momento de finalizarla. Desde el historial puedes consultar el informe de un Servicio Principal firmado y compartirlo con el cliente.
+
+<ManualVideo id="video-informes" src="https://pub-2559f81105d04a23a042fba8f4f13697.r2.dev/manual/informes-tecnicos/v1/informes-tecnicos-v1.mp4" title="Informes técnicos · 1:06" />
+
+## Abre el informe del servicio
+
+Con el rol activo **Administrador**, abre **Servicios → Historial**. Localiza el Servicio Principal finalizado y elige **Informe**.
+
+<VideoTimestamp target="video-informes" seconds={8.858}>Ver en el video · 0:09</VideoTimestamp>
+
+Revisa el resumen, los resultados por Área, el monitoreo, los hallazgos y las evidencias que correspondan a la visita. El informe también muestra las observaciones y recomendaciones que se registraron al cierre. Si se atendieron vehículos, verás sus placas en **Vehículos atendidos**. Puedes consultar las dos firmas registradas. En las gráficas de cumplimiento y capturas, selecciona o señala un punto para ver el valor de esa visita. Para conservar una copia, usa **Imprimir o Guardar PDF** y elige el formato A4 en el navegador.
+
+## Envía el informe al cliente
+
+1. Selecciona **Enviar informe**.
+2. Marca los destinatarios registrados o agrega otras direcciones válidas, hasta un máximo de veinte destinatarios únicos.
+3. Revisa el asunto y el mensaje si necesitas personalizarlos. Comprueba los destinatarios antes de enviar.
+
+<VideoTimestamp target="video-informes" seconds={33.692}>Ver en el video · 0:34</VideoTimestamp>
+
+El mensaje incluye el enlace del informe y los certificados correspondientes al servicio. Si falta un PDF, el sistema intenta prepararlo antes de enviar. El correo no se envía si falla la preparación de algún certificado obligatorio. Si el estado del envío es incierto, revisa **Enviados** en Gmail antes de repetirlo.
+
+## Gestiona los enlaces compartidos
+
+El cliente puede abrir el mismo informe desde el botón o el código QR del correo. Puede consultar las evidencias disponibles e imprimir una copia. El enlace vence después de noventa días. Para anular el acceso antes, abre **Enviar informe**, revisa los enlaces vigentes y confirma la revocación.
+
+<VideoTimestamp target="video-informes" seconds={41.120}>Ver en el video · 0:41</VideoTimestamp>

@@ -65,7 +65,8 @@
               "operacion/puestos-monitoreo",
               "operacion/hallazgos",
               "operacion/finalizacion",
-              "operacion/refuerzos-residenciales"
+              "operacion/refuerzos-residenciales",
+              "operacion/informes-tecnicos"
             ]
           }
         ]
