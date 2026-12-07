@@ -62,7 +62,8 @@
               "operacion/proximos-confirmar",
               "operacion/inicio-servicio",
               "operacion/recorrido-mip",
-              "operacion/puestos-monitoreo"
+              "operacion/puestos-monitoreo",
+              "operacion/hallazgos"
             ]
           }
         ]
