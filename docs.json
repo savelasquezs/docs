@@ -60,7 +60,8 @@
               "operacion/programar-servicios",
               "operacion/agenda",
               "operacion/proximos-confirmar",
-              "operacion/inicio-servicio"
+              "operacion/inicio-servicio",
+              "operacion/recorrido-mip"
             ]
           }
         ]
