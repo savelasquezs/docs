@@ -40,6 +40,7 @@
                 "pages": [
                   "configuracion/catalogos-mip",
                   "configuracion/catalogos-mip/productos",
+                  "configuracion/catalogos-mip/metodos-aplicacion",
                   "configuracion/catalogos-mip/trampas",
                   "configuracion/catalogos-mip/plagas",
                   "configuracion/catalogos-mip/criterios"
