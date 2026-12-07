@@ -1,0 +1,48 @@
+---
+title: "Caja de técnicos y entregas de efectivo"
+sidebarTitle: "Caja de técnicos"
+description: "Revisa el efectivo confirmado por técnico, registra entregas parciales o totales y consulta el saldo y los reportes desde Mi caja."
+icon: "banknote"
+keywords:
+  - "caja por técnico"
+  - "efectivo confirmado"
+  - "entrega parcial"
+  - "Mi caja"
+  - "anular entrega"
+---
+
+import { ManualVideo, VideoTimestamp } from '/snippets/manual-video.jsx';
+
+La caja por técnico muestra el efectivo confirmado a su nombre y las entregas registradas. Desde **Mi caja**, cada Técnico puede consultar sus reportes, entregas y saldo.
+
+<ManualVideo id="video-caja-tecnicos" src="https://pub-2559f81105d04a23a042fba8f4f13697.r2.dev/manual/finanzas-caja-tecnicos/v1/finanzas-caja-tecnicos-v1.mp4" title="Caja de técnicos · 1:16" />
+
+## Reporta un cobro desde la visita
+
+Con el rol activo **Técnico**, abre un Servicio Principal asignado que esté iniciado o finalizado. Selecciona **Reportar cobro**, revisa el saldo cobrable, indica el importe y el medio y confirma con **Reportar pago**. El reporte queda pendiente hasta que Administración lo valide.
+
+<VideoTimestamp target="video-caja-tecnicos" seconds={8.072}>Ver en el video · 0:08</VideoTimestamp>
+
+## Revisa Mi caja y adjunta un comprobante
+
+Con el rol activo **Técnico**, abre **Mi caja**. Consulta el efectivo recaudado, lo entregado, el saldo pendiente y tus reportes de cobro.
+
+<VideoTimestamp target="video-caja-tecnicos" seconds={23.710}>Ver en el video · 0:24</VideoTimestamp>
+
+Si el medio es transferencia, adjunta una foto del comprobante. Para retomar una carga interrumpida, localiza el reporte en **Mi caja**, adjunta la foto y selecciona **Subir**. Comprueba que aparezca **Ver comprobante**.
+
+<VideoTimestamp target="video-caja-tecnicos" seconds={33.049}>Ver en el video · 0:33</VideoTimestamp>
+
+## Consulta el saldo por técnico
+
+Con el rol activo **Administrador**, abre **Pagos y caja → Caja por técnico**. Selecciona al Técnico y revisa su efectivo confirmado, las entregas y el saldo pendiente de entregar. El saldo es acumulado. Las transferencias se revisan como pagos y no aumentan el efectivo de la caja.
+
+<VideoTimestamp target="video-caja-tecnicos" seconds={50.269}>Ver en el video · 0:50</VideoTimestamp>
+
+## Registra una entrega
+
+Cuando recibas efectivo del Técnico, selecciónalo en **Caja por técnico** y abre **Recibir dinero**. Escribe el importe parcial o total y deja una observación si corresponde. Pulsa **Registrar entrega** y comprueba que el saldo disminuya por el importe registrado. Por ejemplo, si debes recibir 100.000 COP y registras una entrega de 40.000 COP, quedarán pendientes 60.000 COP.
+
+<VideoTimestamp target="video-caja-tecnicos" seconds={60.447}>Ver en el video · 1:00</VideoTimestamp>
+
+Si registraste una entrega por error, usa su acción de anulación y deja el motivo. La anulación conserva el historial.
