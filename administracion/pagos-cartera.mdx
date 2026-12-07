@@ -1,0 +1,42 @@
+---
+title: "Registro de pagos y gestión de cartera"
+sidebarTitle: "Pagos y cartera"
+description: "Consulta el saldo consolidado del cliente, distribuye un pago entre visitas y revisa los reportes de cobro antes de confirmarlos."
+icon: "wallet"
+keywords:
+  - "cartera"
+  - "registrar pago"
+  - "confirmar pago"
+  - "abono"
+  - "comprobante de transferencia"
+---
+
+import { ManualVideo, VideoTimestamp } from '/snippets/manual-video.jsx';
+
+En **Pagos y caja** puedes revisar lo que debe un cliente, registrar su pago y consultar los cobros reportados por los técnicos. La cartera reúne las visitas de todas las Sedes del mismo cliente.
+
+<ManualVideo id="video-pagos-cartera" src="https://pub-2559f81105d04a23a042fba8f4f13697.r2.dev/manual/finanzas-pagos-cartera/v1/finanzas-pagos-cartera-v1.mp4" title="Pagos y cartera · 1:18" />
+
+## Consulta la cuenta del cliente
+
+Con el rol activo **Administrador**, abre **Pagos y caja → Cartera** y selecciona el cliente. Revisa los Servicios Principales finalizados, los abonos confirmados y el saldo disponible. En **Condiciones**, consulta o ajusta la modalidad **Por servicio** o **Crédito** y su plazo cuando corresponda.
+
+<VideoTimestamp target="video-pagos-cartera" seconds={7.592}>Ver en el video · 0:08</VideoTimestamp>
+
+## Registra un pago
+
+1. Abre **Registrar abono** y confirma que seleccionaste al cliente correcto.
+2. Registra el importe en pesos y el medio del pago.
+3. Distribuye el importe entre los servicios que el cliente está abonando. Revisa el saldo disponible de cada visita antes de confirmar.
+
+<VideoTimestamp target="video-pagos-cartera" seconds={31.018}>Ver en el video · 0:31</VideoTimestamp>
+
+Si el cliente pagó una parte en efectivo y otra por transferencia, registra cada medio como un abono separado.
+
+## Revisa los cobros reportados
+
+Abre **Movimientos** para consultar los reportes pendientes. Cuando corresponda, revisa el comprobante y valida que la operación se haya recibido realmente. Confirma o rechaza el reporte según el resultado. Un reporte pendiente sigue pendiente hasta que se complete la validación.
+
+<VideoTimestamp target="video-pagos-cartera" seconds={55.443}>Ver en el video · 0:55</VideoTimestamp>
+
+Si necesitas corregir un pago confirmado, usa la acción de anular desde el movimiento y registra el motivo. El sistema conserva el movimiento original y el historial de la anulación.
