@@ -34,6 +34,7 @@
             "group": "Configuración",
             "icon": "settings",
             "pages": [
+              "configuracion/areas-plantillas",
               {
                 "group": "Catálogos MIP",
                 "icon": "list-tree",
