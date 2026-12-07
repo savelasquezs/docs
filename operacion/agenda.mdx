@@ -1,0 +1,52 @@
+---
+title: "Gestión de la agenda de servicios"
+sidebarTitle: "Agenda de servicios"
+description: "Consulta visitas confirmadas, filtra por fecha y equipo, y reprograma servicios desde la vista semanal o el detalle de una visita."
+icon: "calendar-days"
+keywords:
+  - "agenda semanal"
+  - "reprogramar servicio"
+  - "mover una cita"
+  - "conflicto de horario"
+  - "servicios programados"
+---
+
+import { ManualVideo, VideoTimestamp } from '/snippets/manual-video.jsx';
+
+La agenda reúne las visitas programadas. Usa los filtros para encontrar una cita o abre la vista semanal para revisar la disponibilidad y actualizar el horario de un servicio programado.
+
+<ManualVideo id="video-agenda" src="https://pub-2559f81105d04a23a042fba8f4f13697.r2.dev/manual/servicios-agenda/v1/servicios-agenda-v1.mp4" title="Gestión de agenda · 1:17" />
+
+## Consulta las visitas
+
+Con el rol activo **Administrador**, abre **Servicios → Agenda**. Usa el buscador y la fecha o rango para localizar una visita. También puedes filtrar por estado, tipo o técnico. Abre su detalle para consultar el equipo, la programación y la información de pago.
+
+<VideoTimestamp target="video-agenda" seconds={9.439}>Ver en el video · 0:09</VideoTimestamp>
+
+## Usa la vista semanal
+
+En **Semana** puedes cambiar de intervalo y consultar los servicios según su fecha de inicio. En el teléfono, elige un día en la franja semanal. Usa **Lista** para ver las visitas ordenadas o **Horario** para consultar el día por horas.
+
+En escritorio, selecciona una hora libre o el signo **+** del día para abrir la programación con la fecha elegida. El horario queda reservado cuando confirmas el formulario de [Programación de servicios](/operacion/programar-servicios).
+
+<VideoTimestamp target="video-agenda" seconds={26.038}>Ver en el video · 0:26</VideoTimestamp>
+
+## Reprograma un servicio
+
+1. Selecciona el bloque de un servicio **Programado** para abrir **Reprogramar**. En escritorio también puedes arrastrarlo a otra hora de la misma semana.
+2. Revisa la fecha y la hora propuestas. Si arrastras una visita, verás una confirmación antes de guardar.
+3. Confirma el cambio y comprueba la posición de la visita. Si cancelas, se conserva el horario anterior.
+
+<VideoTimestamp target="video-agenda" seconds={33.594}>Ver en el video · 0:34</VideoTimestamp>
+
+Si el servicio tiene un Refuerzo, mover el Principal arrastrándolo conserva la fecha del Refuerzo. Abre **Reprogramar** si necesitas ajustar las dos visitas. Las visitas finalizadas o canceladas pueden consultarse desde su detalle.
+
+## Resuelve un cruce de horarios
+
+Si un técnico ya está asignado a otra visita en ese horario, revisa los servicios señalados. Elige un técnico disponible o cambia la fecha y hora de un servicio que siga **Programado**. Guarda después de resolver todos los cruces. La agenda conserva la programación anterior mientras el cambio no se confirme.
+
+## Cancela una visita programada
+
+Vuelve a **Tabla**, localiza la visita y abre **Cancelar** en su fila. Indica el motivo y confirma. La visita deja libre el horario y queda disponible en **Historial** con el estado **Cancelado**.
+
+<VideoTimestamp target="video-agenda" seconds={55.422}>Ver en el video · 0:55</VideoTimestamp>

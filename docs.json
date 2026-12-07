@@ -56,7 +56,8 @@
             "group": "Operación",
             "icon": "calendar-days",
             "pages": [
-              "operacion/programar-servicios"
+              "operacion/programar-servicios",
+              "operacion/agenda"
             ]
           }
         ]
